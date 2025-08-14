@@ -25,6 +25,9 @@ The program is led by Chris and Richard Taylor, who provide **5 hours of daily m
 
 With over **10,114 active members**, the program has created one of the largest wholesale real estate communities online.
 
+**Ready to join over 10,000 successful wholesale real estate investors?** **[Get started with Hold My Hand Wholesale for just $19.99/month](https://prml.ink/Real-estate)** and begin building your real estate business today.
+
+
 ## Program Pricing and What's Included
 
 ### Monthly Membership Cost
@@ -71,6 +74,9 @@ This incredibly affordable price point makes real estate education accessible to
 - Creative finance transaction coordinators
 - Legal document templates
 - Business formation guidance
+
+  **Ready to join over 10,000 successful wholesale real estate investors?** **[Get started with Hold My Hand Wholesale for just $19.99/month](https://prml.ink/Real-estate)** and begin building your real estate business today.
+
 
 ## Real Student Reviews and Success Stories
 
@@ -129,6 +135,9 @@ The consistent positive feedback focuses on:
 - Over 10,000 active community members
 - Students earning $10k-$100k+ monthly
 - Consistent positive feedback
+
+**Ready to join over 10,000 successful wholesale real estate investors?** **[Get started with Hold My Hand Wholesale for just $19.99/month](https://prml.ink/Real-estate)** and begin building your real estate business today.
+
 
 ### Potential Drawbacks
 
